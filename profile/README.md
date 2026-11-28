@@ -20,4 +20,4 @@ Achieving these goals requires more than developing input devices; we also need 
 In development.
 
 # Join us!
-If youre interested in this project and want to contribute ideas, 3D-models or software just write us a message.
+If youre interested in this project and want to contribute ideas, 3D-models or software, just [write an email](mailto:exo-suit@cygnusxone.de)!
